@@ -1,0 +1,2 @@
+car[[:space:]]price[[:space:]]model.pkl filter=lfs diff=lfs merge=lfs -text
+car_price_model.pkl filter=lfs diff=lfs merge=lfs -text
